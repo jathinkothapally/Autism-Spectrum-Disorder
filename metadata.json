@@ -1,0 +1,8 @@
+{
+  "name": "ASD Detection using VGG19",
+  "description": "Autism Spectrum Disorder detection system using VGG19 deep learning model for facial expression analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [],
+  "C7": [],
+  "aq": []
+}
